@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Система комментариев</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="comments-container">
+    <div class="comments-header">
+      <h1 class="comments-title">Комментарии <span class="comments-count">0</span></h1>
+      <div class="controls-panel">
+        <select id="sortSelect" class="sort-select">
+          <option value="date-desc">По дате (новые)</option>
+          <option value="date-asc">По дате (старые)</option>
+          <option value="rating-desc">По оценкам (высокие)</option>
+          <option value="rating-asc">По оценкам (низкие)</option>
+          <option value="replies-desc">По ответам (много)</option>
+          <option value="replies-asc">По ответам (мало)</option>
+        </select>
+        <button id="favoritesFilterBtn" class="favorites-filter-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2 L15 9 L22 9 L16 14 L19 21 L12 17 L5 21 L8 14 L2 9 L9 9 Z" />
+          </svg>
+          Избранное
+        </button>
+      </div>
+    </div>
+
+    <div id="commentFormContainer"></div>
+
+    <div id="commentList" class="comment-list"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
